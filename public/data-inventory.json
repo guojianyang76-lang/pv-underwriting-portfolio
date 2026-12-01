@@ -1,0 +1,450 @@
+{
+  "generated_at": "2026-10-21 20:04",
+  "metrics": [
+    {
+      "label": "组件型号索引",
+      "value": "4025 条",
+      "source": "公开组件库列表页（含中文镜像）",
+      "note": "覆盖列表页 202 / 548 页；型号 → 产品页链接"
+    },
+    {
+      "label": "型号主干（去功率后缀后去重）",
+      "value": "3720 条",
+      "source": "同上，按主干归并",
+      "note": "同一个主干下的不同功率档共用一份参数，也是「同系列推断」的依据"
+    },
+    {
+      "label": "本地组件抗灾参数库",
+      "value": "15 个型号",
+      "source": "厂商公开数据表（人工核验后录入）",
+      "note": "报告中标「已人工核验」，优先级最高"
+    },
+    {
+      "label": "联网查询到的组件型号",
+      "value": "9 条",
+      "source": "产品页正文 / 厂商数据表",
+      "note": "命中产品页或数据表时自动落库"
+    },
+    {
+      "label": "图片型数据表识读记录",
+      "value": "2 份",
+      "source": "厂商数据表 PDF（图片型）",
+      "note": "模型只做 OCR，数值由确定性规则抽取"
+    },
+    {
+      "label": "地区气象台站",
+      "value": "589 个台站",
+      "source": "GB 50009-2012 表 E.5（公开全文转录）",
+      "note": "覆盖 34 个省级行政区，其中 470 个台站有雪压数据"
+    },
+    {
+      "label": "照片识别缓存",
+      "value": "2082 份",
+      "source": "多模态模型识别结果",
+      "note": "含模型、耗时与原始输出，便于复现"
+    },
+    {
+      "label": "待人工补充的型号",
+      "value": "8 条",
+      "source": "自动通道查不到",
+      "note": "系统不会为查不到的型号编数值"
+    },
+    {
+      "label": "不适用输入",
+      "value": "0 条",
+      "source": "识别结果本身不是组件型号",
+      "note": "逆变器型号 / 厂商名，不属于缺数据"
+    },
+    {
+      "label": "省级行政区覆盖率",
+      "value": "34 / 34",
+      "source": "GB 50009-2012 表 E.5",
+      "note": "全国 34 个省级行政区全部覆盖（含港澳台）"
+    },
+    {
+      "label": "组件列表页覆盖率",
+      "value": "202 / 548 页（36.9%）",
+      "source": "公开组件库列表页",
+      "note": "已覆盖的页面里型号基本不重复，续爬可继续提升命中率"
+    }
+  ],
+  "provinces": [
+    "上海",
+    "云南",
+    "内蒙古",
+    "北京",
+    "台湾",
+    "吉林",
+    "四川",
+    "天津",
+    "宁夏",
+    "安徽",
+    "山东",
+    "山西",
+    "广东",
+    "广西",
+    "新疆",
+    "江苏",
+    "江西",
+    "河北",
+    "河南",
+    "浙江",
+    "海南",
+    "湖北",
+    "湖南",
+    "澳门",
+    "甘肃",
+    "福建",
+    "西藏",
+    "贵州",
+    "辽宁",
+    "重庆",
+    "陕西",
+    "青海",
+    "香港",
+    "黑龙江"
+  ],
+  "province_detail": [
+    {
+      "province": "上海",
+      "stations": 1,
+      "with_snow": 1,
+      "wind_min": 0.55,
+      "wind_max": 0.55,
+      "snow_min": 0.2,
+      "snow_max": 0.2,
+      "snowiest": "上海市（0.2 kN/m²）"
+    },
+    {
+      "province": "云南",
+      "stations": 33,
+      "with_snow": 9,
+      "wind_min": 0.3,
+      "wind_max": 0.65,
+      "snow_min": 0.25,
+      "snow_max": 0.9,
+      "snowiest": "德钦（0.9 kN/m²）"
+    },
+    {
+      "province": "内蒙古",
+      "stations": 48,
+      "with_snow": 48,
+      "wind_min": 0.4,
+      "wind_max": 0.75,
+      "snow_min": 0.1,
+      "snow_max": 0.6,
+      "snowiest": "牙克石市图里河（0.6 kN/m²）"
+    },
+    {
+      "province": "北京",
+      "stations": 1,
+      "with_snow": 1,
+      "wind_min": 0.45,
+      "wind_max": 0.45,
+      "snow_min": 0.4,
+      "snow_max": 0.4,
+      "snowiest": "北京市（0.4 kN/m²）"
+    },
+    {
+      "province": "台湾",
+      "stations": 12,
+      "with_snow": 0,
+      "wind_min": 0.35,
+      "wind_max": 1.85,
+      "snow_min": null,
+      "snow_max": null,
+      "snowiest": "-"
+    },
+    {
+      "province": "吉林",
+      "stations": 22,
+      "with_snow": 22,
+      "wind_min": 0.3,
+      "wind_max": 0.65,
+      "snow_min": 0.2,
+      "snow_max": 1.15,
+      "snowiest": "扶松县东岗（1.15 kN/m²）"
+    },
+    {
+      "province": "四川",
+      "stations": 27,
+      "with_snow": 14,
+      "wind_min": 0.3,
+      "wind_max": 0.45,
+      "snow_min": 0.1,
+      "snow_max": 0.5,
+      "snowiest": "石渠（0.5 kN/m²）"
+    },
+    {
+      "province": "天津",
+      "stations": 2,
+      "with_snow": 2,
+      "wind_min": 0.5,
+      "wind_max": 0.55,
+      "snow_min": 0.35,
+      "snow_max": 0.4,
+      "snowiest": "天津市（0.4 kN/m²）"
+    },
+    {
+      "province": "宁夏",
+      "stations": 9,
+      "with_snow": 9,
+      "wind_min": 0.3,
+      "wind_max": 0.65,
+      "snow_min": 0.1,
+      "snow_max": 0.4,
+      "snowiest": "海源（0.4 kN/m²）"
+    },
+    {
+      "province": "安徽",
+      "stations": 14,
+      "with_snow": 14,
+      "wind_min": 0.35,
+      "wind_max": 0.7,
+      "snow_min": 0.35,
+      "snow_max": 0.65,
+      "snowiest": "霍山（0.65 kN/m²）"
+    },
+    {
+      "province": "山东",
+      "stations": 23,
+      "with_snow": 22,
+      "wind_min": 0.35,
+      "wind_max": 0.86,
+      "snow_min": 0.15,
+      "snow_max": 0.55,
+      "snowiest": "泰安市泰山（0.55 kN/m²）"
+    },
+    {
+      "province": "山西",
+      "stations": 15,
+      "with_snow": 14,
+      "wind_min": 0.3,
+      "wind_max": 0.55,
+      "snow_min": 0.25,
+      "snow_max": 0.35,
+      "snowiest": "太原市（0.35 kN/m²）"
+    },
+    {
+      "province": "广东",
+      "stations": 25,
+      "with_snow": 0,
+      "wind_min": 0.3,
+      "wind_max": 1.05,
+      "snow_min": null,
+      "snow_max": null,
+      "snowiest": "-"
+    },
+    {
+      "province": "广西",
+      "stations": 15,
+      "with_snow": 0,
+      "wind_min": 0.3,
+      "wind_max": 1.1,
+      "snow_min": null,
+      "snow_max": null,
+      "snowiest": "-"
+    },
+    {
+      "province": "新疆",
+      "stations": 21,
+      "with_snow": 21,
+      "wind_min": 0.3,
+      "wind_max": 1.35,
+      "snow_min": 0.05,
+      "snow_max": 1.65,
+      "snowiest": "阿勒泰市（1.65 kN/m²）"
+    },
+    {
+      "province": "江苏",
+      "stations": 18,
+      "with_snow": 18,
+      "wind_min": 0.35,
+      "wind_max": 0.55,
+      "snow_min": 0.2,
+      "snow_max": 0.65,
+      "snowiest": "南京市（0.65 kN/m²）"
+    },
+    {
+      "province": "江西",
+      "stations": 17,
+      "with_snow": 16,
+      "wind_min": 0.3,
+      "wind_max": 0.55,
+      "snow_min": 0.35,
+      "snow_max": 0.95,
+      "snowiest": "庐山（0.95 kN/m²）"
+    },
+    {
+      "province": "河北",
+      "stations": 19,
+      "with_snow": 19,
+      "wind_min": 0.3,
+      "wind_max": 0.55,
+      "snow_min": 0.2,
+      "snow_max": 0.4,
+      "snowiest": "遵化（0.4 kN/m²）"
+    },
+    {
+      "province": "河南",
+      "stations": 18,
+      "with_snow": 18,
+      "wind_min": 0.3,
+      "wind_max": 0.45,
+      "snow_min": 0.2,
+      "snow_max": 0.55,
+      "snowiest": "信阳市（0.55 kN/m²）"
+    },
+    {
+      "province": "浙江",
+      "stations": 20,
+      "with_snow": 17,
+      "wind_min": 0.3,
+      "wind_max": 1.8,
+      "snow_min": 0.3,
+      "snow_max": 1.6,
+      "snowiest": "临安县天目山（1.6 kN/m²）"
+    },
+    {
+      "province": "海南",
+      "stations": 9,
+      "with_snow": 0,
+      "wind_min": 0.45,
+      "wind_max": 1.8,
+      "snow_min": null,
+      "snow_max": null,
+      "snowiest": "-"
+    },
+    {
+      "province": "湖北",
+      "stations": 18,
+      "with_snow": 18,
+      "wind_min": 0.3,
+      "wind_max": 0.4,
+      "snow_min": 0.2,
+      "snow_max": 0.95,
+      "snowiest": "巴东县绿葱坡（0.95 kN/m²）"
+    },
+    {
+      "province": "湖南",
+      "stations": 21,
+      "with_snow": 21,
+      "wind_min": 0.3,
+      "wind_max": 0.75,
+      "snow_min": 0.2,
+      "snow_max": 0.75,
+      "snowiest": "南岳（0.75 kN/m²）"
+    },
+    {
+      "province": "澳门",
+      "stations": 1,
+      "with_snow": 0,
+      "wind_min": 0.85,
+      "wind_max": 0.85,
+      "snow_min": null,
+      "snow_max": null,
+      "snowiest": "-"
+    },
+    {
+      "province": "甘肃",
+      "stations": 20,
+      "with_snow": 19,
+      "wind_min": 0.3,
+      "wind_max": 0.55,
+      "snow_min": 0.1,
+      "snow_max": 0.55,
+      "snowiest": "乌鞘岭（0.55 kN/m²）"
+    },
+    {
+      "province": "福建",
+      "stations": 20,
+      "with_snow": 9,
+      "wind_min": 0.3,
+      "wind_max": 1.3,
+      "snow_min": 0.25,
+      "snow_max": 0.6,
+      "snowiest": "崇安县七仙山（0.6 kN/m²）"
+    },
+    {
+      "province": "西藏",
+      "stations": 10,
+      "with_snow": 10,
+      "wind_min": 0.3,
+      "wind_max": 0.75,
+      "snow_min": 0.15,
+      "snow_max": 0.4,
+      "snowiest": "安多（0.4 kN/m²）"
+    },
+    {
+      "province": "贵州",
+      "stations": 13,
+      "with_snow": 12,
+      "wind_min": 0.3,
+      "wind_max": 0.35,
+      "snow_min": 0.15,
+      "snow_max": 0.35,
+      "snowiest": "威宁（0.35 kN/m²）"
+    },
+    {
+      "province": "辽宁",
+      "stations": 25,
+      "with_snow": 25,
+      "wind_min": 0.3,
+      "wind_max": 0.65,
+      "snow_min": 0.3,
+      "snow_max": 0.7,
+      "snowiest": "清原（0.7 kN/m²）"
+    },
+    {
+      "province": "重庆",
+      "stations": 5,
+      "with_snow": 1,
+      "wind_min": 0.3,
+      "wind_max": 0.4,
+      "snow_min": 0.35,
+      "snow_max": 0.35,
+      "snowiest": "奉节（0.35 kN/m²）"
+    },
+    {
+      "province": "陕西",
+      "stations": 19,
+      "with_snow": 19,
+      "wind_min": 0.3,
+      "wind_max": 0.5,
+      "snow_min": 0.15,
+      "snow_max": 0.7,
+      "snowiest": "华阴县华山（0.7 kN/m²）"
+    },
+    {
+      "province": "青海",
+      "stations": 35,
+      "with_snow": 35,
+      "wind_min": 0.3,
+      "wind_max": 0.55,
+      "snow_min": 0.1,
+      "snow_max": 0.4,
+      "snowiest": "泽库（0.4 kN/m²）"
+    },
+    {
+      "province": "香港",
+      "stations": 2,
+      "with_snow": 0,
+      "wind_min": 0.9,
+      "wind_max": 1.25,
+      "snow_min": null,
+      "snow_max": null,
+      "snowiest": "-"
+    },
+    {
+      "province": "黑龙江",
+      "stations": 31,
+      "with_snow": 31,
+      "wind_min": 0.3,
+      "wind_max": 0.65,
+      "snow_min": 0.3,
+      "snow_max": 1.4,
+      "snowiest": "虎林（1.4 kN/m²）"
+    }
+  ],
+  "note": "以上为本机已采集的数据资产；气象数据来自 GB 50009-2012 表 E.5，组件参数来自厂商公开数据表与本地核验库，均可在报告中追溯到来源链接。"
+}

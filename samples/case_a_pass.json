@@ -1,0 +1,211 @@
+{
+  "case_id": "CASE-A-合规标的",
+  "applicant": {
+    "insured_name": "苏州晨光精密制造有限公司",
+    "insured_address": "江苏省苏州市吴中区木渎镇金枫路 128 号",
+    "policy_start_date": "2026-10-25",
+    "project_type": "工商业分布式",
+    "capacity_kw": "1.2MW",
+    "insured_amount_wan": "360",
+    "grid_date": "2023-06-18",
+    "industry": "金属制品加工",
+    "installer": "苏州瑞光新能源工程有限公司",
+    "operator": "苏州晨光精密制造有限公司（自运维）",
+    "claim_history": "近 5 年无出险记录"
+  },
+  "site": {
+    "province": "江苏省",
+    "city": "苏州市",
+    "history_max_hail_mm": 25,
+    "design_wind_speed": "32 m/s"
+  },
+  "materials": [
+    {
+      "id": "M1",
+      "provided": true,
+      "files": [
+        "A_全景_1.jpg",
+        "A_全景_2.jpg"
+      ],
+      "confidence": 0.94,
+      "checks": {
+        "M1-1": {
+          "confidence": 0.93,
+          "evidence": {
+            "file": "A_全景_1.jpg",
+            "location": "画面全景",
+            "quote": "彩钢瓦厂房与园区道路，未见水体、农田、林地"
+          }
+        },
+        "M1-2": {
+          "confidence": 0.91
+        },
+        "M1-3": {
+          "confidence": 0.9
+        },
+        "M1-4": {
+          "confidence": 0.92,
+          "evidence": {
+            "file": "A_全景_1.jpg",
+            "location": "右下角水印",
+            "quote": "2026-10-18 09:31 31.2451N 120.5122E"
+          }
+        }
+      }
+    },
+    {
+      "id": "M2",
+      "provided": true,
+      "files": [
+        "A_屋顶连接处_1.jpg"
+      ],
+      "confidence": 0.92,
+      "checks": {
+        "M2-1": {
+          "confidence": 0.91,
+          "evidence": {
+            "quote": "识别为彩钢瓦屋顶，夹具锚固到位"
+          }
+        },
+        "M2-2": {
+          "confidence": 0.9
+        },
+        "M2-3": {
+          "confidence": 0.89
+        }
+      }
+    },
+    {
+      "id": "M3",
+      "provided": true,
+      "files": [
+        "A_女儿墙_1.jpg"
+      ],
+      "confidence": 0.9,
+      "checks": {
+        "M3-1": {
+          "confidence": 0.89,
+          "evidence": {
+            "quote": "女儿墙完好，防雷引下线连接到位"
+          }
+        },
+        "M3-2": {
+          "confidence": 0.88
+        }
+      }
+    },
+    {
+      "id": "M4",
+      "provided": true,
+      "files": [
+        "A_车间_1.jpg"
+      ],
+      "confidence": 0.9,
+      "checks": {
+        "M4-1": {
+          "confidence": 0.88,
+          "evidence": {
+            "quote": "车间内为金属件与装配线，无易燃可燃品堆放"
+          }
+        },
+        "M4-2": {
+          "confidence": 0.9,
+          "evidence": {
+            "quote": "金属制品加工，非火灾高风险行业"
+          }
+        }
+      }
+    },
+    {
+      "id": "M5",
+      "provided": true,
+      "files": [
+        "A_备案证.pdf"
+      ],
+      "confidence": 0.95,
+      "checks": {
+        "M5-1": {
+          "confidence": 0.95,
+          "evidence": {
+            "quote": "项目名称：1.2MW 屋顶分布式光伏发电项目"
+          }
+        },
+        "M5-2": {
+          "confidence": 0.93
+        },
+        "M5-3": {
+          "confidence": 0.92
+        },
+        "M5-4": {
+          "confidence": 0.94
+        }
+      }
+    },
+    {
+      "id": "M6",
+      "provided": true,
+      "files": [
+        "A_电气_1.jpg"
+      ],
+      "confidence": 0.88,
+      "checks": {
+        "M6-1": {
+          "confidence": 0.88
+        }
+      }
+    },
+    {
+      "id": "M7",
+      "provided": true,
+      "files": [
+        "A_铭牌_1.jpg",
+        "A_汇流箱_1.jpg"
+      ],
+      "confidence": 0.92,
+      "checks": {
+        "M7-1": {
+          "confidence": 0.93,
+          "evidence": {
+            "quote": "JAM66D42-715/MB 715W"
+          }
+        },
+        "M7-2": {
+          "confidence": 0.9,
+          "evidence": {
+            "抗冰雹等级": "直径 35mm",
+            "抗风压等级": "2400Pa",
+            "雪荷载等级": "5400Pa"
+          }
+        },
+        "M7-3": {
+          "confidence": 0.91,
+          "evidence": {
+            "note": "组件抗冰雹 35mm 覆盖当地历史最大 25mm",
+            "抗灾能力等级": "A",
+            "预期出险风险等级": "低"
+          }
+        },
+        "M7-4": {
+          "confidence": 0.87
+        }
+      }
+    },
+    {
+      "id": "M8",
+      "provided": true,
+      "files": [
+        "A_监控覆盖_1.jpg"
+      ],
+      "confidence": 0.85,
+      "checks": {
+        "M8-1": {
+          "signal": "hit",
+          "confidence": 0.85,
+          "evidence": {
+            "quote": "电站四角与通道均有摄像头覆盖，无死角"
+          }
+        }
+      }
+    }
+  ]
+}

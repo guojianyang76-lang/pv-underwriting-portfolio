@@ -1,0 +1,70 @@
+# See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
+
+# dependencies
+/node_modules
+/.pnp
+.pnp.*
+.yarn/*
+!.yarn/patches
+!.yarn/plugins
+!.yarn/releases
+!.yarn/versions
+
+# testing
+/coverage
+
+# next.js
+/.next/
+/out/
+
+# production
+/build
+
+# misc
+.DS_Store
+*.pem
+
+# debug
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# local scratch (generated test images etc.)
+/tmp/
+
+# generated PDF reports: only the deliverable samples are tracked
+/output/pdf/*
+!/output/pdf/评审材料包-A.pdf
+!/output/pdf/评审材料包-B.pdf
+!/output/pdf/评审材料包-C.pdf
+!/output/pdf/评审材料包A-核保报告.pdf
+!/output/pdf/评审材料包B-核保报告.pdf
+!/output/pdf/补充内部材料-华都塑编（山东莘县）-核保报告.pdf
+!/output/pdf/补充内部材料-顶利新能源（广西资源县）-核保报告.pdf
+
+# python
+__pycache__/
+*.pyc
+
+# env files (can opt-in for committing if needed)
+.env*
+
+# 识别缓存：随材料包可重跑的生成产物，不进仓库
+/data/cache/recognitions/
+
+# Codex 内部目录
+/.codex-finalizer/
+
+# 旧版截图目录（生成产物，只保留当前 output/screenshots/ 下的正式截图）
+/output/screenshots-*/
+
+# 调试输出
+*.inspect.ndjson
+
+# vercel
+.vercel
+
+# typescript
+*.tsbuildinfo
+next-env.d.ts

@@ -1,0 +1,200 @@
+{
+  "case_id": "CASE-C-含提示加费场景",
+  "applicant": {
+    "insured_name": "宁波恒隆橡塑制品有限公司",
+    "insured_address": "浙江省宁波市北仑区大碶街道工业区 66 号",
+    "policy_start_date": "2026-10-25",
+    "project_type": "工商业分布式",
+    "capacity_kw": "2.4MW",
+    "insured_amount_wan": "720",
+    "grid_date": "2019-11-05",
+    "industry": "橡塑制品",
+    "installer": "宁波恒隆机电安装有限公司",
+    "operator": "宁波恒隆新材料有限公司",
+    "claim_history": "2024 年因冰雹导致 12 块组件损坏，赔付 1.8 万元"
+  },
+  "site": {
+    "province": "浙江省",
+    "city": "宁波市",
+    "history_max_hail_mm": 35,
+    "design_wind_speed": "39 m/s"
+  },
+  "materials": [
+    {
+      "id": "M1",
+      "provided": true,
+      "files": [
+        "C_全景_1.jpg",
+        "C_全景_2.jpg"
+      ],
+      "confidence": 0.9,
+      "checks": {
+        "M1-1": {
+          "confidence": 0.89
+        },
+        "M1-2": {
+          "confidence": 0.88
+        },
+        "M1-3": {
+          "signal": "hit",
+          "confidence": 0.86,
+          "evidence": {
+            "file": "C_全景_2.jpg",
+            "location": "第二排阵列通道",
+            "quote": "通道内堆放少量废旧包装物与盘绕线缆，未完全堵塞"
+          }
+        },
+        "M1-4": {
+          "confidence": 0.9
+        }
+      }
+    },
+    {
+      "id": "M2",
+      "provided": true,
+      "files": [
+        "C_屋顶连接处_1.jpg"
+      ],
+      "confidence": 0.89,
+      "checks": {
+        "M2-1": {
+          "confidence": 0.88,
+          "evidence": {
+            "quote": "彩钢瓦屋顶，老旧厂房，屋面局部锈蚀"
+          }
+        },
+        "M2-2": {
+          "confidence": 0.87
+        },
+        "M2-3": {
+          "confidence": 0.86
+        }
+      }
+    },
+    {
+      "id": "M3",
+      "provided": true,
+      "files": [
+        "C_女儿墙_1.jpg"
+      ],
+      "confidence": 0.87,
+      "checks": {
+        "M3-1": {
+          "signal": "missing",
+          "confidence": 0.86,
+          "evidence": {
+            "file": "C_女儿墙_1.jpg",
+            "quote": "屋面边缘无女儿墙、无围栏防护"
+          }
+        },
+        "M3-2": {
+          "confidence": 0.85
+        }
+      }
+    },
+    {
+      "id": "M4",
+      "provided": true,
+      "files": [
+        "C_车间_1.jpg"
+      ],
+      "confidence": 0.88,
+      "checks": {
+        "M4-1": {
+          "signal": "hit",
+          "confidence": 0.87,
+          "evidence": {
+            "file": "C_车间_1.jpg",
+            "location": "车间东侧堆货区",
+            "quote": "堆放橡胶半成品与纸箱，属可燃物但非高危危化品"
+          }
+        },
+        "M4-2": {
+          "confidence": 0.86,
+          "evidence": {
+            "quote": "橡塑制品行业，已按规则完成火灾高风险行业加费投保"
+          }
+        }
+      }
+    },
+    {
+      "id": "M5",
+      "provided": true,
+      "files": [
+        "C_备案证.pdf"
+      ],
+      "confidence": 0.93,
+      "checks": {
+        "M5-1": {
+          "confidence": 0.93
+        },
+        "M5-2": {
+          "confidence": 0.91,
+          "evidence": {
+            "quote": "备案项目单位为宁波恒隆橡塑制品有限公司，被保人为其全资子公司宁波恒隆新材料有限公司，核心字号一致，按同一集团口径通过"
+          }
+        },
+        "M5-3": {
+          "confidence": 0.9
+        },
+        "M5-4": {
+          "confidence": 0.92
+        }
+      }
+    },
+    {
+      "id": "M6",
+      "provided": true,
+      "files": [
+        "C_电气_1.jpg"
+      ],
+      "confidence": 0.86,
+      "checks": {
+        "M6-1": {
+          "confidence": 0.86
+        }
+      }
+    },
+    {
+      "id": "M7",
+      "provided": true,
+      "files": [
+        "C_铭牌_1.jpg",
+        "C_汇流箱_1.jpg"
+      ],
+      "confidence": 0.91,
+      "checks": {
+        "M7-1": {
+          "confidence": 0.92,
+          "evidence": {
+            "quote": "JAM60D40-580/MB 580W"
+          }
+        },
+        "M7-2": {
+          "confidence": 0.88,
+          "evidence": {
+            "抗冰雹等级": "直径 20mm",
+            "抗风压等级": "1800Pa"
+          }
+        },
+        "M7-3": {
+          "signals": [
+            "insufficient",
+            "insufficient_with_condition"
+          ],
+          "confidence": 0.9,
+          "evidence": {
+            "note": "组件抗冰雹 20mm 远低于当地历史最大 35mm（比值 0.57，低于免责线 0.6），抗风压 1800Pa 为标称值，按安装方式折减 0.9 后为 1620Pa，仍高于当地设计风速要求；最薄弱环节为抗冰雹",
+            "安装方式折减系数": 0.9,
+            "安装方式档位": "unknown",
+            "抗灾能力等级": "C",
+            "预期出险风险等级": "中高"
+          }
+        },
+        "M7-4": {
+          "confidence": 0.86
+        }
+      }
+    }
+  ]
+}

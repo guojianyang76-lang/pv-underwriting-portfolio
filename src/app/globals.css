@@ -1,0 +1,133 @@
+@import "tailwindcss";
+
+@theme inline {
+  /* 画布与容器 */
+  --color-canvas: #f5f5f7;
+  --color-surface: #ffffff;
+  --color-surface-muted: #fafafc;
+  --color-surface-sunken: #f1f1f4;
+
+  /* 描边：极细、极淡，靠阴影而不是靠线来分层 */
+  --color-line: #e9e9ee;
+  --color-line-strong: #dcdce3;
+
+  /* 文字 */
+  --color-ink: #1d1d1f;
+  --color-ink-muted: #6e6e73;
+  --color-ink-subtle: #92929a;
+
+  /* 品牌 */
+  --color-navy: #0b2545;
+  --color-navy-hover: #143863;
+  --color-navy-soft: #eff3f9;
+
+  /* 强调与状态 */
+  --color-accent: #0071e3;
+  --color-accent-soft: #f0f7ff;
+  --color-positive: #1d7d3f;
+  --color-negative: #c8102e;
+
+  --radius-card: 18px;
+  --radius-panel: 22px;
+
+  --shadow-xs: 0 1px 2px rgba(17, 17, 19, 0.04), 0 0 0 1px rgba(17, 17, 19, 0.04);
+  --shadow-sm: 0 2px 10px rgba(17, 17, 19, 0.05), 0 0 0 1px rgba(17, 17, 19, 0.04);
+  --shadow-md: 0 14px 36px rgba(17, 17, 19, 0.08), 0 0 0 1px rgba(17, 17, 19, 0.05);
+  --shadow-lg: 0 30px 70px rgba(17, 17, 19, 0.12), 0 0 0 1px rgba(17, 17, 19, 0.05);
+
+  --font-sans: var(--font-geist-sans), "PingFang SC", "Hiragino Sans GB",
+    "Microsoft YaHei", "Noto Sans SC", system-ui, sans-serif;
+  --font-mono: var(--font-geist-mono), "SFMono-Regular", Consolas, monospace;
+}
+
+@layer base {
+  html {
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    text-rendering: optimizeLegibility;
+  }
+
+  body {
+    background-color: var(--color-canvas);
+    background-image: radial-gradient(
+      1100px 520px at 10% -12%,
+      #ffffff 0%,
+      rgba(255, 255, 255, 0) 62%
+    );
+    background-repeat: no-repeat;
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+  }
+
+  h1,
+  h2,
+  h3 {
+    letter-spacing: -0.012em;
+  }
+
+  ::selection {
+    background-color: rgba(0, 113, 227, 0.16);
+  }
+
+  :focus-visible {
+    outline: 2px solid rgba(0, 113, 227, 0.5);
+    outline-offset: 2px;
+  }
+
+  textarea,
+  input,
+  button,
+  select {
+    font: inherit;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}
+
+@layer utilities {
+  /* 等宽数字：数据列对齐用，Apple 的表格页都用这个 */
+  .tnum {
+    font-variant-numeric: tabular-nums;
+    font-feature-settings: "tnum" 1;
+  }
+
+  .hairline {
+    box-shadow: inset 0 0 0 1px rgba(17, 17, 19, 0.055);
+  }
+
+  /* 从风险点总览跳转后，短暂高亮目标检查项，帮核保人定位证据 */
+  @keyframes check-flash {
+    0% {
+      background-color: rgba(0, 113, 227, 0.1);
+    }
+    100% {
+      background-color: transparent;
+    }
+  }
+
+  .check-flash {
+    animation: check-flash 1.6s ease-out 1;
+  }
+
+  /* 新案件解析完成时，左侧列表里对应条目短暂高亮提醒 */
+  @keyframes case-pulse {
+    0%,
+    100% {
+      background-color: rgba(0, 113, 227, 0.08);
+    }
+    50% {
+      background-color: rgba(0, 113, 227, 0.18);
+    }
+  }
+
+  .case-pulse {
+    animation: case-pulse 1.2s ease-in-out 3;
+  }
+}

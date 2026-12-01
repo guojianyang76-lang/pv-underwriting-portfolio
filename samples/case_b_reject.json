@@ -1,0 +1,111 @@
+{
+  "case_id": "CASE-B-含拒保场景",
+  "applicant": {
+    "insured_name": "兴化市水乡新能源有限公司",
+    "insured_address": "江苏省泰州市兴化市戴南镇水产养殖区",
+    "policy_start_date": "2026-10-25",
+    "project_type": "工商业分布式",
+    "capacity_kw": "12.6MW",
+    "insured_amount_wan": "4200",
+    "grid_date": "2024-03-20",
+    "industry": "水产养殖",
+    "installer": "兴化宏达电力建设有限公司",
+    "operator": "兴化水乡新能源运维部",
+    "claim_history": "2025 年因台风导致部分组件损坏，赔付 12 万元"
+  },
+  "site": {
+    "province": "江苏省",
+    "city": "泰州市"
+  },
+  "materials": [
+    {
+      "id": "M1",
+      "provided": true,
+      "files": [
+        "B_全景_1.jpg",
+        "B_全景_2.jpg"
+      ],
+      "confidence": 0.91,
+      "checks": {
+        "M1-1": {
+          "signal": "hit",
+          "labels": [
+            "涉水",
+            "渔业"
+          ],
+          "confidence": 0.89,
+          "evidence": {
+            "file": "B_全景_1.jpg",
+            "location": "画面左侧与后景",
+            "quote": "电站三面被鱼塘环绕，紧邻河道水面"
+          }
+        },
+        "M1-2": {
+          "confidence": 0.88
+        },
+        "M1-3": {
+          "confidence": 0.86
+        },
+        "M1-4": {
+          "confidence": 0.9
+        }
+      }
+    },
+    {
+      "id": "M2",
+      "provided": true,
+      "files": [
+        "B_屋顶连接处_1.jpg"
+      ],
+      "confidence": 0.88,
+      "checks": {
+        "M2-1": {
+          "confidence": 0.87
+        },
+        "M2-2": {
+          "signal": "hit",
+          "labels": [
+            "涉水"
+          ],
+          "confidence": 0.86,
+          "evidence": {
+            "quote": "支架立于水面之上，基础位于养殖塘内"
+          }
+        },
+        "M2-3": {
+          "confidence": 0.85
+        }
+      }
+    },
+    {
+      "id": "M5",
+      "provided": true,
+      "files": [
+        "B_备案证.pdf"
+      ],
+      "confidence": 0.93,
+      "checks": {
+        "M5-1": {
+          "signal": "hit",
+          "confidence": 0.93,
+          "evidence": {
+            "quote": "项目名称：戴南镇渔光互补光伏发电项目"
+          }
+        },
+        "M5-2": {
+          "signal": "mismatch",
+          "confidence": 0.9,
+          "evidence": {
+            "quote": "备案项目单位为兴化水乡新能源有限公司，被保人为泰州绿源农业科技有限公司，名称核心字号不同且未声明关联关系，需核保人核实是否属子公司或关联企业"
+          }
+        },
+        "M5-3": {
+          "confidence": 0.9
+        },
+        "M5-4": {
+          "confidence": 0.92
+        }
+      }
+    }
+  ]
+}

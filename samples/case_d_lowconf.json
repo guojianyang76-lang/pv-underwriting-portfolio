@@ -1,0 +1,69 @@
+{
+  "case_id": "CASE-D-材料不达标",
+  "applicant": {
+    "insured_name": "临沂盛达物流有限公司",
+    "insured_address": "山东省临沂市兰山区义堂镇物流园 8 号",
+    "policy_start_date": "2026-10-25",
+    "project_type": "工商业分布式",
+    "capacity_kw": "1.8MW",
+    "insured_amount_wan": "540",
+    "grid_date": "2022-08-30",
+    "industry": "仓储物流",
+    "installer": "临沂盛达建设有限公司",
+    "operator": "临沂盛达物流有限公司",
+    "claim_history": "待客户补充"
+  },
+  "site": {
+    "province": "山东省",
+    "city": "临沂市"
+  },
+  "materials": [
+    {
+      "id": "M1",
+      "provided": true,
+      "files": [
+        "D_全景_1.jpg"
+      ],
+      "confidence": 0.42,
+      "checks": {
+        "M1-1": {
+          "confidence": 0.42,
+          "evidence": {
+            "file": "D_全景_1.jpg",
+            "location": "画面整体",
+            "quote": "夜间拍摄、画面模糊，无法判断周边是否有水体或农田"
+          }
+        },
+        "M1-2": {
+          "confidence": 0.4
+        },
+        "M1-4": {
+          "signal": "missing",
+          "confidence": 0.95,
+          "evidence": {
+            "quote": "照片无水印，无法提取拍摄日期与经纬度"
+          }
+        }
+      }
+    },
+    {
+      "id": "M5",
+      "provided": true,
+      "files": [
+        "D_备案证.jpg"
+      ],
+      "confidence": 0.38,
+      "checks": {
+        "M5-1": {
+          "confidence": 0.38,
+          "evidence": {
+            "quote": "扫描件倾斜严重、字迹叠影，项目名称无法确认"
+          }
+        },
+        "M5-4": {
+          "confidence": 0.35
+        }
+      }
+    }
+  ]
+}
