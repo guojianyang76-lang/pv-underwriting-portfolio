@@ -33,15 +33,8 @@ yarn-error.log*
 # local scratch (generated test images etc.)
 /tmp/
 
-# generated PDF reports: only the deliverable samples are tracked
-/output/pdf/*
-!/output/pdf/评审材料包-A.pdf
-!/output/pdf/评审材料包-B.pdf
-!/output/pdf/评审材料包-C.pdf
-!/output/pdf/评审材料包A-核保报告.pdf
-!/output/pdf/评审材料包B-核保报告.pdf
-!/output/pdf/补充内部材料-华都塑编（山东莘县）-核保报告.pdf
-!/output/pdf/补充内部材料-顶利新能源（广西资源县）-核保报告.pdf
+# generated deliverables (not part of the public source snapshot)
+/output/
 
 # python
 __pycache__/
@@ -49,6 +42,7 @@ __pycache__/
 
 # env files (can opt-in for committing if needed)
 .env*
+!.env.example
 
 # 识别缓存：随材料包可重跑的生成产物，不进仓库
 /data/cache/recognitions/
